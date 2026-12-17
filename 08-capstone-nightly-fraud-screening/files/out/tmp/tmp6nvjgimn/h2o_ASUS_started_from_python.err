@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.RuntimeException: Invalid ice_root: D:/Pentaho Academy/Pentaho-Courses/developer-ml-specialty/08-capstone-nightly-fraud-screening/files/out/tmp/tmp6nvjgimn, Illegal character in path at index 10: D:/Pentaho Academy/Pentaho-Courses/developer-ml-specialty/08-capstone-nightly-fraud-screening/files/out/tmp/tmp6nvjgimn
+	at water.H2O.main(H2O.java:2394)
+	at water.H2OStarter.start(H2OStarter.java:26)
+	at water.H2OStarter.start(H2OStarter.java:67)
+	at water.H2OApp.main(H2OApp.java:12)

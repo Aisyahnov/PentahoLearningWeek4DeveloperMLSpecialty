@@ -1,0 +1,7 @@
+16:59:01.712 [main] WARN  hex.tree.xgboost.XGBoostExtension - Cannot initialize XGBoost backend! Xgboost (enabled GPUs) needs: 
+  - CUDA 8.0
+XGboost (minimal version) needs: 
+  - GCC 4.7+
+Apple silicon is not supported yet
+For more details, run in debug mode: `java -Dlog4j.configuration=file:///tmp/log4j.properties -jar h2o.jar`
+

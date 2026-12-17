@@ -1,0 +1,109 @@
+{
+  "id": "developer-ml-specialty",
+  "analytics": {
+    "measurementId": "G-KYGTRFPPE7"
+  },
+  "contact": {
+    "to": "academy@pentaho.com",
+    "webhookUrl": "",
+    "heading": "Contact Us",
+    "blurb": "Ask us anything about the course, or tell us what you would like to know about Pentaho products and services. This is separate from the exam.",
+    "messagePlaceholder": "What would you like to know?",
+    "sendLabel": "Send"
+  },
+  "title": "Developer - ML Specialty",
+  "description": "Machine learning with Pentaho Data Integration. A credit-card fraud-detection use case covering H2O AutoML, supervised learning with an H2O GBM in Python, and handling imbalanced datasets, then the model in production: monitoring, threshold tuning and retraining, an H2O scoring service, and real-time scoring from Kafka.",
+  "version": "0.1.16",
+  "kind": "workshop",
+  "platform": "windows11",
+  "level": {
+    "number": 2,
+    "name": "Specialty"
+  },
+  "mode": "sequential",
+  "theme": {
+    "accent": "#b91c1c"
+  },
+  "assistant": {
+    "ollamaURL": "http://localhost:11434",
+    "mcpURL": "https://docs.pentaho.com/~gitbook/mcp",
+    "defaultProfile": "cpu",
+    "models": {
+      "cpu": "llama3.2:3b",
+      "gpu": "gemma4:12b"
+    },
+    "ladder": [
+      "gemma4:12b",
+      "qwen2.5:7b"
+    ],
+    "subject": "machine learning pipelines in PDI (AutoML with H2O, model training and scoring in Python Executor steps, and fraud-detection workflows)",
+    "suggestions": [
+      "How does the AutoML transformation hand data to H2O?",
+      "Where does the training step save the model, and how does predict find it?",
+      "What path goes in the Python Executor's virtual environment box?",
+      "Why does my Python Executor step fail to load the model?"
+    ]
+  },
+  "moduleSummaries": [
+    {
+      "title": "Getting Started",
+      "summary": "How to get the most out of this guide, and what the course needs: Python 3.11+ with H2O and JupyterLab in the h2o-env virtual environment, and optionally a Google account for Colab."
+    },
+    {
+      "title": "Machine Learning",
+      "summary": "Detect credit-card fraud with Pentaho Data Integration: discover models automatically with H2O AutoML, learn fraud patterns with a supervised algorithm, and handle the imbalanced datasets that make fraud detection hard."
+    },
+    {
+      "title": "ML in Production",
+      "summary": "Keep a model earning its place: measure it against the outcomes the fraud team confirms, choose the threshold that costs least, retrain it only when it drifts, score orders through a long-running H2O service, and score them as they arrive from Kafka."
+    },
+    {
+      "title": "Capstone Project",
+      "summary": "One project across the course: a nightly job that retrains an H2O fraud model behind a quality gate, scores the night's new orders with it, and writes a review queue at the fraud team's threshold."
+    }
+  ],
+  "launchers": {
+    "spoon": {
+      "label": "Pentaho Data Integration",
+      "windows": "C:\\Pentaho\\design-tools\\data-integration\\spoon.bat",
+      "linux": "~/Pentaho/design-tools/data-integration/spoon.sh",
+      "macos": "~/Pentaho/design-tools/data-integration/spoon.sh",
+      "fileArg": "-file="
+    }
+  },
+  "install": {
+    "code": "ML",
+    "signIn": "ml",
+    "workshop": true,
+    "kits": [
+      "ML",
+      "MySQL",
+      "Streaming"
+    ],
+    "pdiDriver": true
+  },
+  "completionCertificate": {
+    "title": "Pentaho Developer - Machine Learning - Specialty Level",
+    "topics": [
+      "Data wrangling and feature engineering in PDI",
+      "Python Executor steps with H2O",
+      "Model search with H2O AutoML",
+      "Training, measuring and saving a GBM",
+      "Scoring at a business threshold",
+      "Monitoring, threshold tuning and retraining",
+      "Scoring as a service and from Kafka"
+    ],
+    "capstone": "Completed a capstone project: a nightly fraud screening job that retrains an H2O GBM behind a quality gate, scores the night's new orders with features shared by training and scoring, and queues the likely fraud for review.",
+    "validYears": 2,
+    "signatory": {
+      "name": "Jason Allaway",
+      "title": "President Pentaho - A Leo Software Group Company"
+    },
+    "watermark": "PENTAHO",
+    "requires": {
+      "labChecks": [
+        "08-capstone-nightly-fraud-screening"
+      ]
+    }
+  }
+}
